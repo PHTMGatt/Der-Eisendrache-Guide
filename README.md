@@ -1,51 +1,34 @@
-# Der Eisendrache Easter Egg Guide
+# Der Eisendrache Guide
 
-![Der Eisendrache](https://raw.githubusercontent.com/PHTMGatt/12-React-Portfolio/main/src/assets/photos/DE.png)
+> **Retired.** This was one of the original one-map sites behind Zombies Hub 1.0, and its own site is offline. The current guide is live at **[Zombies Hub 2.0](https://zombies-hub-2-0.onrender.com/maps/der-eisendrache)** ([source](https://github.com/PHTMGatt/Zombies-Hub-2.0)).
 
-Welcome to the **ultimate Der Eisendrache Easter Egg guide** — built for clarity, speed, and no-nonsense completion.
+A walkthrough site for the main Easter egg on the Call of Duty Zombies map Der Eisendrache.
 
-This is part of a larger project aiming to become the **cleanest, most usable Zombies Easter Egg resource online**.
+![Der Eisendrache guide with its step list and embedded video](docs/portfolio/cover.webp)
 
----
+Solo project by Bryen Gatt, 2025. Kept as the "before" picture: each map was its own app and its own site until 2.0 brought them together.
 
-## 🎯 What's Inside
+## What is in it
 
-✅ **Step-by-step Easter Egg flow**  
-✅ **Detailed bow upgrade guides**  
-✅ **Part locations** (Shield, Ragnarok, Plunger)  
-✅ **Wisp step with visual aids**  
-✅ **Optional Side Easter Eggs**  
-✅ **Timestamped video walkthroughs**  
-✅ **Mobile-friendly, frosted glass UI**
+- The main quest steps beside an embedded video walkthrough
+- A page for the base bow and for each upgrade: electric, fire, wolf and void
+- Part locations, and a page for the wisp step
 
----
+Built with React 18, TypeScript, React Router and Vite.
 
-## 🧱 Layout Philosophy
+## Run it locally
 
-This guide is:
+Needs Node.js 20 or newer.
 
-- **Modular** – each section is self-contained and reusable
-- **Uncluttered** – no fluff, just facts
-- **Scalable** – designed as a template for other maps like Origins, GK, and Rev
-- **Respectful** – credits and disclaimers provided for all outside content
+```bash
+git clone https://github.com/PHTMGatt/Der-Eisendrache-Guide.git
+cd Der-Eisendrache-Guide
+npm install
+npm run dev       # http://localhost:3000
+```
 
-Whether you're a first-timer or revisiting the map, this guide is built to be your **one-stop DE companion**.
+There are no automated tests, and the packages are from 2025. Fine for a look on your own machine; update them before hosting it anywhere.
 
----
+## Credits
 
-## 🧠 Credits & Disclaimers
-
-All video and image credits are listed on the [Credits page](#) inside the site.  
-This project is **fan-made**, non-commercial, and not affiliated with Activision or Treyarch.
-
-See [LICENSE](./LICENSE) for full legal details (MIT).
-
----
-
-## 🚀 Part of Zombies Hub+
-
-This guide is part of **Zombies Hub+**, a modern project to rebuild every major Zombies map with clean, timestamped, and fully data-driven walkthroughs.
-
-Stay tuned for more.
-
----
+A fan project, not connected to Activision or Treyarch. Call of Duty names and images belong to their owners. The code is under the [MIT License](LICENSE).
